@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    " D ",
+    "DSD",
+    " D "
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:diamond_block"
+    },
+    "S": {
+      "item": "lastsword:the_last_sword_you_will_ever_need_lv4"
+    }
+  },
+  "result": {
+    "id": "lastsword:the_last_sword_you_will_ever_need_lv5",
+    "count": 1
+  }
+}

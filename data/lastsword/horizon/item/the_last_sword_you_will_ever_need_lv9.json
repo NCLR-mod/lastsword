@@ -1,0 +1,61 @@
+{
+  "template": "minecraft:netherite_sword",
+  "components": {
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:attack_damage",
+        "id": "lastsword:base_attack_damage",
+        "amount": 8000.0,
+        "operation": "add_value",
+        "slot": "mainhand"
+      },
+      {
+        "type": "minecraft:attack_speed",
+        "id": "lastsword:base_attack_speed",
+        "amount": -2.4,
+        "operation": "add_value",
+        "slot": "mainhand"
+      }
+    ],
+    "minecraft:unbreakable": {},
+    "minecraft:enchantment_glint_override": true,
+    "minecraft:tool": {
+      "rules": [
+        {
+          "blocks": "#minecraft:mineable/pickaxe",
+          "speed": 2400.0,
+          "correct_for_drops": true
+        },
+        {
+          "blocks": "#minecraft:mineable/axe",
+          "speed": 2400.0,
+          "correct_for_drops": true
+        },
+        {
+          "blocks": "#minecraft:mineable/shovel",
+          "speed": 2400.0,
+          "correct_for_drops": true
+        },
+        {
+          "blocks": "#minecraft:mineable/hoe",
+          "speed": 2400.0,
+          "correct_for_drops": true
+        },
+        {
+          "blocks": "#minecraft:sword_efficient",
+          "speed": 2400.0,
+          "correct_for_drops": true
+        }
+      ],
+      "default_mining_speed": 2400.0,
+      "damage_per_block": 0
+    },
+    "minecraft:lore": [
+      {
+        "text": "等级: 9",
+        "color": "aqua",
+        "italic": false
+      }
+    ]
+  }
+}

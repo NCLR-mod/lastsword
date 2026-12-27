@@ -1,0 +1,17 @@
+{
+  "title": "itemGroup.lastsword.swords",
+  "icon": "lastsword:really_the_last_sword_you_will_ever_need",
+  "items": [
+    "lastsword:the_last_sword_you_will_ever_need_lv1",
+    "lastsword:the_last_sword_you_will_ever_need_lv2",
+    "lastsword:the_last_sword_you_will_ever_need_lv3",
+    "lastsword:the_last_sword_you_will_ever_need_lv4",
+    "lastsword:the_last_sword_you_will_ever_need_lv5",
+    "lastsword:the_last_sword_you_will_ever_need_lv6",
+    "lastsword:the_last_sword_you_will_ever_need_lv7",
+    "lastsword:the_last_sword_you_will_ever_need_lv8",
+    "lastsword:the_last_sword_you_will_ever_need_lv9",
+    "lastsword:the_last_sword_you_will_ever_need_lv10",
+    "lastsword:really_the_last_sword_you_will_ever_need"
+  ]
+}

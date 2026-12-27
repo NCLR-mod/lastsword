@@ -1,0 +1,13 @@
+id = "lastsword"
+name = "最终之剑"
+version = "0.2.0"
+description = "最终之剑：完整复刻原版模组的 11 个阶段（等级 1-10 与终极真最终之剑），使用原版模组的贴图与手持模型，逐级合成、超高伤害、不可破坏；仅真最终之剑右键召唤有伤害的雷电。"
+authors = ["ranrui151"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+wasm_memory_mib = 128
+
+[wasm]
+sha512 = "6928a373c9e22f98d6b730b6349ce4ac53f806587b471c06517487b6faac2ce2ed4d8e0b6d187d179d98cf7f3394ec36380b26c83c675a9436f9ff87ca381637"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
